@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "Auditable Neural Differential Distinguishers for Reduced-Round Lightweight-Style Block Ciphers"
+message: "If you use this repository, please cite the manuscript and this reproducibility package."
+type: software
+authors:
+  - family-names: "Azeem"
+    given-names: "Muhammad"
+version: "1.0.0"
+date-released: "2026-07-18"
+repository-code: "https://github.com/azeemali7009-star/auditable-neural-differential-distinguishers"
+license: "MIT"
+keywords:
+  - neural distinguishers
+  - differential cryptanalysis
+  - machine learning
+  - reproducibility
+  - lightweight cryptography
