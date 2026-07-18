@@ -1,0 +1,16 @@
+{
+  "out": "../data",
+  "samples": 8000,
+  "rounds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "delta": 15,
+  "epochs": 3,
+  "batch_size": 512,
+  "seed": 20260706
+}
